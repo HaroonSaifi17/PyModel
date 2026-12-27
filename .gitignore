@@ -1,2 +1,6 @@
 venv/
 similarity.pkl
+
+.venv/
+.env
+__pycache__/
